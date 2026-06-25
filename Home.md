@@ -1,1 +1,58 @@
-Welcome to the pannel-ac-evo-server wiki!
+# AC EVO Server Panel — Documentation
+
+Bienvenue sur la documentation complète du **AC EVO Server Panel**, une interface web open source pour gérer un ou plusieurs serveurs dédiés **Assetto Corsa EVO**.
+
+---
+
+## Navigation rapide
+
+### 🚀 Démarrer
+| Page | Description |
+|------|-------------|
+| [Installation](Installation) | Installer le panel de zéro (Docker, SteamCMD) |
+| [Configuration](Configuration) | Toutes les variables `.env` expliquées |
+| [Mise à jour](Mise-a-jour) | Mettre à jour le panel sans interruption |
+| [Architecture](Architecture) | Comment Docker, volumes et containers s'organisent |
+
+### 👥 Par rôle utilisateur
+| Rôle | Pages |
+|------|-------|
+| 👁️ **Spectateur / Public** | [Accueil publique](Accueil-publique) · [Timing en direct](Timing-en-direct) · [Résultats](Resultats) · [Classement global](Classement-global) |
+| 🏎️ **Pilote** | [Espace pilote](Espace-pilote) |
+| 🔧 **Admin** | [Serveur](Serveur) · [Configuration serveur](Configuration-serveur) · [Événements](Evenements) · [Pilotes](Pilotes) · [Véhicules](Vehicules) · [Circuits](Circuits) · [Paramètres](Parametres) |
+| ⚙️ **Superadmin** | [Multi-serveur](Multi-serveur) · [Comptes admin](Parametres#comptes-administrateurs) |
+| 🤖 **Bot TCP** | [Bot TCP in-game](Bot-TCP) |
+
+---
+
+## Rôles en un coup d'œil
+
+| Rôle | Qui ? | Accès |
+|------|-------|-------|
+| **Public / Spectateur** | Tout visiteur | Page d'accueil, résultats, timing en direct (lecture) |
+| **Pilote** | Compte Driver approuvé | + Dashboard pilote, inscriptions aux événements |
+| **Admin** | Compte AdminAccount | + Gestion complète du serveur, événements, pilotes |
+| **Superadmin** | Compte AdminAccount superadmin | + Gestion multi-serveurs, comptes admin, paramètres système |
+
+Voir [Rôles et accès](Roles-et-acces) pour le détail complet.
+
+---
+
+## Fonctionnalités principales
+
+- **Serveur de jeu** — démarrage, arrêt, restart, watchdog auto-restart, logs en direct
+- **Multi-serveurs** — chaque serveur ACE EVO dans son propre container Docker
+- **Config JSON** — éditeur complet (circuit, météo, sessions, voitures) avec roulement de configs
+- **Événements** — calendrier, inscriptions pilotes, lancement automatique
+- **Timing en direct** — classement live via bot TCP, tours invalides signalés en temps réel
+- **Résultats** — import automatique, classement détaillé, leaderboard saison
+- **Multilingue** — FR / EN / ES / DE / IT
+
+---
+
+## Liens utiles
+
+- [Dépôt GitHub](https://github.com/Zyphro3D/pannel-ac-evo-server)
+- [Releases](https://github.com/Zyphro3D/pannel-ac-evo-server/releases)
+- [Signaler un bug](https://github.com/Zyphro3D/pannel-ac-evo-server/issues)
+- [Soutenir le projet ☕](https://ko-fi.com/zyphro3d)
