@@ -1,5 +1,7 @@
 # Installation
 
+> ⚠ **Page obsolète.** Depuis la v2.2.0, le panel s'installe en une seule commande et télécharge lui-même le serveur ACE EVO (plus de SteamCMD ni de `git clone` à la main). Suivez le [guide de démarrage](Getting-Started) ou la section Installation du [README](https://github.com/Zyphro3D/pannel-ac-evo-server#-installation). La suite est conservée pour les installations anciennes.
+
 Ce guide couvre l'installation complète du panel sur un serveur Linux avec Docker.
 
 **Prérequis :** Debian/Ubuntu (ou tout Linux 64-bit), Docker + Docker Compose, un compte Steam avec ACE EVO.
