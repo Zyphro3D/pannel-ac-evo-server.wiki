@@ -1,5 +1,7 @@
 # AC EVO Server Panel — Documentation
 
+> 📖 **Documentation complète, à jour (v2.5), en français et en anglais : <https://evopanel.zyphro.fr/docs/>** · **Full, up-to-date documentation (v2.5), in French and English: <https://evopanel.zyphro.fr/en/docs/>**
+>
 > 🇬🇧 **New here? Start with the [Getting started guide](Getting-Started)**: install, download the game server, configure your first race and let players join, step by step with screenshots.
 >
 > 🇫🇷 **Nouveau ? Suivez le [guide de démarrage](Getting-Started)** (en anglais) : il reflète l'installation actuelle en une commande. Les autres pages de ce wiki datent de juin 2026 et sont en cours de mise à jour ; le [README](https://github.com/Zyphro3D/pannel-ac-evo-server#readme) fait foi.
