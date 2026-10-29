@@ -59,23 +59,24 @@ Click **Install** and leave the page open: the download takes a few minutes and 
 
 ## 4. Find your way around
 
-Everything you need as an organiser is in the **Admin** menu (top right).
+Everything you need as an organiser is in the **Admin** menu (top right), sorted into four groups with a one-line explanation under each entry.
 
 ![The Admin menu](images/guide/03-admin-menu.jpg)
 
-| Menu | What it is for |
+| Group | What you find there |
 |---|---|
-| **Server** | Start / stop the server, edit what is raced (track, weather, sessions, cars), schedule configs |
-| **Drivers** | Approve the people who registered on your panel |
-| **Events** | Plan a race on a date, with registrations |
-| **Access** | Whitelist, bans, ballast and restrictor per player |
-| **Settings** | Server name and passwords, Discord, accounts, panel updates |
+| **Server** (titled with the selected server's name) | Dashboard (start, stop, logs), Configurations (track, weather, sessions, cars), Rotation, Server settings (name, ports, passwords, Discord) |
+| **Races and drivers** | Events, Championships, Drivers to approve, Access and penalties (allowlist, bans, ballast) |
+| **Game content** | Cars, Tracks |
+| **Panel** | Servers, General settings, Notifications, Admin accounts, Update, Backup, Health and log |
 
-**Before going further, change the generated passwords:** *Admin → Settings → Accounts*, edit each account and fill in **New password**. While you are there, you can turn on two-factor authentication in *Admin → My account*.
+Looking for a specific setting? Press `Ctrl` + `K` (or **Where to set…?** at the top of the menu) and type "webhook", "password", "port"… The full map is on the [Panel map](https://evopanel.zyphro.fr/en/docs/plan-du-panel/) page.
+
+**Before going further, change the generated passwords:** *Admin → Admin accounts*, edit each account and fill in **New password**. While you are there, you can turn on two-factor authentication in *👤 → My account*.
 
 ## 5. Name your server and set passwords
 
-Go to *Admin → Settings → Server*:
+Go to *Admin → Server settings*:
 
 - **Server name**: the name players will see in the in-game server list.
 - **SERVER_MAX_PLAYERS**: how many cars can join.
@@ -88,7 +89,7 @@ Click **Save changes**.
 
 ## 6. Choose what you race
 
-Go to *Admin → Server → Configuration*. A configuration is one race setup: track, weather, sessions and allowed cars. You start with `default.json`; you can create as many as you want with **New configuration**.
+Go to *Admin → Configurations*. A configuration is one race setup: track, weather, sessions and allowed cars. You start with `default.json`; you can create as many as you want with **New configuration**.
 
 ![Configurations](images/guide/05-configurations.jpg)
 
@@ -103,7 +104,7 @@ Click **Action → Edit** on a configuration:
 
 ## 7. Start the server
 
-Click **Start** (in the editor) or go to *Admin → Server → Status* and click **Start server**.
+Click **Start** (in the editor) or go to *Admin → Dashboard* and click **Start server**.
 
 The very first start takes one or two extra minutes: the panel installs a Windows component the server needs. When the status turns **Online**, the server is running. Turn on **Auto-restart** if you want the panel to restart it automatically after a crash.
 
@@ -136,14 +137,14 @@ Then, in Assetto Corsa EVO, open the online server list and search for your serv
   ![New event](images/guide/08-new-event.jpg)
 
 - **Driver accounts**: players can create an account with **Register** on the sign-in page to sign up for events and keep their lap history. You approve them in *Admin → Drivers*.
-- **Change track automatically**: *Admin → Server → Scheduling* puts several configurations in a queue (config rotation), optionally in a loop.
-- **Discord**: paste webhook URLs in *Admin → Settings → Notifications* to get start/stop/crash messages, best laps and end-of-session summaries.
+- **Change track automatically**: *Admin → Rotation* puts several configurations in a queue (config rotation), optionally in a loop.
+- **Discord**: paste webhook URLs in *Admin → Notifications* to get start/stop/crash messages, best laps and end-of-session summaries.
 - **Several servers on one PC**: *Admin → Servers* (superadmin). Each extra server needs its own ports (server 2: 9701 TCP+UDP and 8082 TCP).
 
 ## Keeping things up to date
 
-- **The panel**: *Admin → Settings → Panel → Panel update*, then **Update**. Every release is signed and verified before it is installed; if the new version does not start, the panel goes back to the previous one.
-- **The game server** (new ACE EVO build on Steam): *Admin → Settings → Server*, **Game server** section, **Update**. You will be asked for your Steam account again.
+- **The panel**: *Admin → Update*, then **Update**. Every release is signed and verified before it is installed; if the new version does not start, the panel goes back to the previous one.
+- **The game server** (new ACE EVO build on Steam): *Admin → Server settings*, **Game server** section, **Update**. You will be asked for your Steam account again.
 
 Your settings, configurations, results and accounts are kept across updates.
 
