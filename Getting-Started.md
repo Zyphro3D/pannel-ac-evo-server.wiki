@@ -61,7 +61,7 @@ Click **Install** and leave the page open: the download takes a few minutes and 
 
 Everything you need as an organiser is in the **Admin** menu (top right), sorted into four groups with a one-line explanation under each entry.
 
-![The Admin menu](images/guide/03-admin-menu.jpg)
+![The Admin menu](images/guide/03-admin-menu.png)
 
 | Group | What you find there |
 |---|---|
