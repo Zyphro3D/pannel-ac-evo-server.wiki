@@ -4,6 +4,8 @@
 >
 > 🇬🇧 **New here? Start with the [Getting started guide](Getting-Started)**: install, download the game server, configure your first race and let players join, step by step with screenshots.
 >
+> 🎬 **Video tutorial (8 min):** [English](https://youtu.be/8FkRYu5EXPA) · [français](https://youtu.be/gVG6A2pLf04)
+>
 > 🇫🇷 **Nouveau ? Suivez le [guide de démarrage](Getting-Started)** (en anglais) : il reflète l'installation actuelle en une commande. Les autres pages de ce wiki datent de juin 2026 et sont en cours de mise à jour ; le [README](https://github.com/Zyphro3D/pannel-ac-evo-server#readme) fait foi.
 
 Bienvenue sur la documentation complète du **AC EVO Server Panel**, une interface web open source pour gérer un ou plusieurs serveurs dédiés **Assetto Corsa EVO**.

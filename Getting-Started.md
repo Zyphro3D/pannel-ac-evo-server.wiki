@@ -2,6 +2,8 @@
 
 This guide takes you from an empty PC to an Assetto Corsa EVO server that your friends can join, in about 20 minutes. Every step is done in the browser except the install command.
 
+> 🎬 **Prefer video?** The whole setup in 8 minutes: [video tutorial in English](https://youtu.be/8FkRYu5EXPA) · [tuto vidéo en français](https://youtu.be/gVG6A2pLf04)
+
 **What you need**
 
 - A PC or server that stays on while people race: **Linux** (Debian, Ubuntu…) or **Windows 10 / 11**.
